@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://cvnmh-two.vercel.app/sitemap.xml
